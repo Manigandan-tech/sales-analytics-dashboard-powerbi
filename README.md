@@ -87,7 +87,7 @@ The dashboard follows a star-schema style modeling approach for efficient analyt
 
 ### Data Model Relationships
 
-![Data Model](screenshots/relation.JPG)
+![Data Model](screenshots/relation.jpg)
 
 ### Customer Trend Analytics
 
