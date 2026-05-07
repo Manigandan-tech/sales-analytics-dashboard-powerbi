@@ -1,0 +1,6 @@
+Power BI
+DAX
+SQL
+Excel
+Data Modeling
+Business Intelligence
